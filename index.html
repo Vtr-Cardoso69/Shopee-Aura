@@ -10,30 +10,116 @@
 </head>
 <body>
     
-    <!-- Cabeçalho -->
-<header class="header">
-    <div class="container">
-        <div class="header-content">
-
-            <span class="logo-icon">✦</span>
-
-            <h1 class="logo">
-                AURA
-                <span>SHOPEE</span>
-            </h1>
-
-            <p class="tagline">
-               Produtos da Shopee da forma nunca vista antes. Selecionados, Oficiais & Seguros 
-            </p>
-
+    <!-- Navigation Bar Clara -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <span class="nav-icon">✦</span> AURA
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Início</a></li>
+                <li><a href="#categoryContainer">Categorias</a></li>
+                <li><a href="#categoryContainer">Buscar</a></li>
+                <li><a href="#footer">Sobre</a></li>
+                <li><a href="index1.html" class="active">Tecnoblade</a></li>
+            </ul>
         </div>
-    </div>
-</header>
+    </nav>
+    
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+
+                <span class="logo-icon">✦</span>
+
+                <h1 class="logo">
+                    AURA
+                    <span>SHOPEE</span>
+                </h1>
+
+                <p class="tagline">
+                   Produtos da Shopee da forma nunca vista antes. Selecionados, Oficiais & Seguros 
+                </p>
+
+            </div>
+        </div>
+    </header>
+
 <style>
-
 /* Importar Fonte */
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
 
+/* --- Estilos do Navbar Claro --- */
+.top-nav {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 12px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    text-decoration: none;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-brand .nav-icon {
+    color: #D4AF37;
+    font-size: 16px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555555;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #b89228;
+}
+
+/* Responsividade do Nav */
+@media (max-width: 600px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+/* --- Estilos do Header --- */
 .header{
     background: linear-gradient(135deg,#0b0b0b,#181818,#0b0b0b);
     padding:70px 20px;
@@ -102,9 +188,9 @@
             </div>
         </div>
 
-            <div class="search-stats">
-                <span id="productCount" class="product-count">Carregando...</span>
-            </div>
+        <div class="search-stats">
+            <span id="productCount" class="product-count">Carregando...</span>
+        </div>
       
     </section>
 
@@ -145,7 +231,7 @@
     </main>
 
     <!-- Rodapé -->
-    <footer class="footer">
+    <footer id="footer" class="footer">
         <div class="container">
             <p>&copy; 2026 ShopeeAura. Dados fornecidos pelo Programa da Shopee.</p>
             <p class="footer-note">Todos os links redirecionam para a Shopee com rastreamento seguro</p>
