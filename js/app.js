@@ -94,6 +94,7 @@ const app = new MarketplaceApp();
 
 // Atalho oculto: pressione A, D e M ao mesmo tempo para abrir o login.
 const adminShortcutKeys = new Set();
+const loginGateKey = 'auraLoginAccess';
 window.addEventListener('keydown', (event) => {
     const key = event.key.toLowerCase();
     if (key === 'a' || key === 'd' || key === 'm') {
@@ -102,6 +103,7 @@ window.addEventListener('keydown', (event) => {
 
     if (adminShortcutKeys.has('a') && adminShortcutKeys.has('d') && adminShortcutKeys.has('m')) {
         adminShortcutKeys.clear();
+        sessionStorage.setItem(loginGateKey, 'granted');
         window.location.assign('login.html');
     }
 });

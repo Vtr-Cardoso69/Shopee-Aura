@@ -15,7 +15,7 @@ function initializeAdmin() {
 
     document.getElementById('logoutButton').addEventListener('click', () => {
         sessionStorage.removeItem(ADMIN_SESSION_KEY);
-        window.location.replace('login.html');
+        window.location.replace('index.html');
     });
 
     if (!window.isFirebaseConfigured()) {

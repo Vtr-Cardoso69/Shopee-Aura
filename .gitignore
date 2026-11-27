@@ -1,0 +1,26 @@
+# Dependências instaladas
+/node_modules/
+
+# Configurações e segredos locais
+.env
+.env.*
+!.env.example
+
+# Logs e dados locais do Firebase
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+firebase-debug.log
+firebase-debug.*.log
+.firebase/
+
+# Artefatos gerados
+/dist/
+/build/
+/coverage/
+
+
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
