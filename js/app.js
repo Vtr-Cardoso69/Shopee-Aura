@@ -92,6 +92,26 @@ class MarketplaceApp {
 // Criar instância global
 const app = new MarketplaceApp();
 
+// Atalho oculto: pressione A, D e M ao mesmo tempo para abrir o login.
+const adminShortcutKeys = new Set();
+window.addEventListener('keydown', (event) => {
+    const key = event.key.toLowerCase();
+    if (key === 'a' || key === 'd' || key === 'm') {
+        adminShortcutKeys.add(key);
+    }
+
+    if (adminShortcutKeys.has('a') && adminShortcutKeys.has('d') && adminShortcutKeys.has('m')) {
+        adminShortcutKeys.clear();
+        window.location.assign('login.html');
+    }
+});
+
+window.addEventListener('keyup', (event) => {
+    adminShortcutKeys.delete(event.key.toLowerCase());
+});
+
+window.addEventListener('blur', () => adminShortcutKeys.clear());
+
 // Inicializar quando o DOM estiver pronto
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {

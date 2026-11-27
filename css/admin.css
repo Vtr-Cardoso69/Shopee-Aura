@@ -1,0 +1,130 @@
+:root {
+    color-scheme: light;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f4f4f4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+}
+
+.admin-panel {
+    width: min(100%, 680px);
+    margin: 0 auto;
+    padding: 28px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.login-panel {
+    max-width: 420px;
+    margin-top: 8vh;
+}
+
+.admin-panel h1,
+.admin-panel h2 {
+    margin-top: 0;
+}
+
+.admin-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.admin-panel form {
+    display: grid;
+    gap: 10px;
+    margin: 24px 0;
+}
+
+.admin-panel label {
+    font-weight: 600;
+}
+
+.admin-panel input {
+    width: 100%;
+    min-height: 42px;
+    margin-bottom: 8px;
+    padding: 9px 11px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.admin-panel button {
+    min-height: 42px;
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 6px;
+    background: #d4af37;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.admin-panel button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.admin-panel .secondary-button {
+    background: #555;
+}
+
+.admin-panel .delete-button {
+    min-height: 34px;
+    background: #b42318;
+}
+
+.admin-panel a {
+    color: #7a5e00;
+}
+
+.form-message {
+    min-height: 1.4em;
+    margin: 0;
+    color: #a32116;
+}
+
+.registered-products {
+    margin: 28px 0;
+}
+
+.registered-products ul {
+    display: grid;
+    gap: 8px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.registered-products li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px;
+    border: 1px solid #e1e1e1;
+    border-radius: 6px;
+}
+
+@media (max-width: 480px) {
+    .admin-panel {
+        padding: 20px;
+    }
+
+    .registered-products li {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

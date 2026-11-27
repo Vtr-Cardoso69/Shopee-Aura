@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login administrativo | AURA</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <main class="admin-panel login-panel">
+        <h1>Acesso administrativo</h1>
+        <form id="loginForm">
+            <label for="username">Usuário</label>
+            <input id="username" name="username" type="text" autocomplete="username" required>
+
+            <label for="password">Senha</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+            <button type="submit">Entrar</button>
+            <p id="loginError" class="form-message" role="alert"></p>
+        </form>
+        <a href="index.html">Voltar à vitrine</a>
+    </main>
+    <script src="js/login.js"></script>
+</body>
+</html>

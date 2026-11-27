@@ -169,6 +169,20 @@ body {
 }
 
 /* ========== GRID DE PRODUTOS ========== */
+.cloud-products-section {
+    padding: 28px 0 0;
+    background-color: white;
+}
+
+.cloud-products-section h2 {
+    margin-bottom: 8px;
+}
+
+.cloud-products-section #cloudProductsStatus {
+    margin-bottom: 16px;
+    color: var(--text-light);
+}
+
 .main-content {
     padding: 40px 0;
     min-height: 100vh;
