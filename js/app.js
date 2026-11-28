@@ -9,7 +9,7 @@
 
 class MarketplaceApp {
     constructor() {
-        this.csvPath = 'https://files.catbox.moe/iy8act.csv';
+        this.csvPath = 'https://files.catbox.moe/d0d2de.csv';
         this.maxRows = Infinity; // changeable limit; use Infinity to load all
         this.isInitialized = false;
     }
